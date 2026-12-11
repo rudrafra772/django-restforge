@@ -1,4 +1,4 @@
-# drf-utils
+# django-restforge
 
 Reusable helpers for Django and Django REST Framework projects, including API response helpers, viewsets, pagination, model utilities, middleware, date and time helpers, JWT helpers, and Twilio Verify helpers.
 
@@ -13,7 +13,7 @@ Reusable helpers for Django and Django REST Framework projects, including API re
 Install from PyPI:
 
 ```bash
-python -m pip install drf-utils
+python -m pip install django-restforge
 ```
 
 The package installs as `utils`. For example:

@@ -3,13 +3,13 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "drf-utils"
+name = "django-restforge"
 version = "0.1.0"
 description = "Reusable utilities for Django and Django REST Framework projects."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { file = "LICENSE" }
-authors = [{ name = "drf-utils contributors" }]
+authors = [{ name = "django-restforge contributors" }]
 keywords = ["django", "django-rest-framework", "utilities"]
 classifiers = [
   "Development Status :: 3 - Alpha",
@@ -42,8 +42,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-username/drf-utils"
-Issues = "https://github.com/your-username/drf-utils/issues"
+Homepage = "https://github.com/your-username/django-restforge"
+Issues = "https://github.com/your-username/django-restforge/issues"
 
 [tool.setuptools]
 package-dir = {"" = "src/drf-utils"}

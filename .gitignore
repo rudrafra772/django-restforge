@@ -10,6 +10,10 @@ dist/
 .eggs/
 *.whl
 
+# Local Git hooks installed by scripts/install-git-hooks.ps1
+.git-hooks/
+scripts/
+
 # Virtual environments
 .venv/
 venv/

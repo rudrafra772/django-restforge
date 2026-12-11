@@ -42,14 +42,15 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-username/django-restforge"
-Issues = "https://github.com/your-username/django-restforge/issues"
+Homepage = "https://github.com/rudrafra772/django-restforge"
+Repository = "https://github.com/rudrafra772/django-restforge"
+Issues = "https://github.com/rudrafra772/django-restforge/issues"
 
 [tool.setuptools]
-package-dir = {"" = "src/drf-utils"}
+package-dir = {"" = "src/django-restforge"}
 include-package-data = true
 
 [tool.setuptools.packages.find]
-where = ["src/drf-utils"]
+where = ["src/django-restforge"]
 include = ["utils*"]
 

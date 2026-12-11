@@ -51,5 +51,5 @@ include-package-data = true
 
 [tool.setuptools.packages.find]
 where = ["src/django-restforge"]
-include = ["utils*"]
+include = ["django_restforge*"]
 

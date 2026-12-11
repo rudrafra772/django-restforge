@@ -1,5 +1,5 @@
 from rest_framework import viewsets, mixins
-from utils.helper.api.custom_response import data_response, error_response
+from django_restforge.utils.helper.api.custom_response import data_response, error_response
 from rest_framework import status
 
 class BaseViewset(viewsets.ModelViewSet):

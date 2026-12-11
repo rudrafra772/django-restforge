@@ -16,11 +16,11 @@ Install from PyPI:
 python -m pip install django-restforge
 ```
 
-The package installs as `utils`. For example:
+The import package is `django_restforge`; utilities live under `django_restforge.utils`. For example:
 
 ```python
-from utils.helper.api.custom_response import data_response, error_response
-from utils.helper.pagination import Pagination
+from django_restforge.utils.helper.api.custom_response import data_response, error_response
+from django_restforge.utils.helper.pagination import Pagination
 ```
 
 ## Features
@@ -37,9 +37,9 @@ from utils.helper.pagination import Pagination
 
 Some helpers are project-specific and need adaptation:
 
-- `utils.models.BaseModel` has a foreign key to `app_auth.UserModel`. Your project must provide that model, or you should adapt the base model before using it.
+- `django_restforge.utils.models.BaseModel` has a foreign key to `app_auth.UserModel`. Your project must provide that model, or you should adapt the base model before using it.
 - The Twilio modules read `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, and `TWILIO_VERIFY_SERVICE_SID` from the environment via `python-decouple`. Set these values before importing those modules.
-- `CurrentUserMiddleware` is provided in `utils.models.createupdateuser`; add it to Django's `MIDDLEWARE` if you want current-user tracking in model helpers.
+- `CurrentUserMiddleware` is provided in `django_restforge.utils.models.createupdateuser`; add it to Django's `MIDDLEWARE` if you want current-user tracking in model helpers.
 - `api_exception_handler` is a DRF exception handler; configure it with `REST_FRAMEWORK["EXCEPTION_HANDLER"]` if desired. `APIErrorMiddleware` is a separate Django middleware.
 
 ## Development install
